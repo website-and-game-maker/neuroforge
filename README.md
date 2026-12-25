@@ -31,6 +31,9 @@ npm run build      # typecheck + production build to dist/
 Pushing to `main` triggers `.github/workflows/deploy.yml`, which typechecks, tests,
 builds, and publishes `dist/` to GitHub Pages.
 
+Pull requests to `main` run the same typecheck, tests and build through
+`.github/workflows/ci.yml`, without publishing.
+
 ## License
 
 MIT

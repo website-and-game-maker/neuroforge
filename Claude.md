@@ -12,6 +12,7 @@ numerical gradient checking.
 - TypeScript, Vite (build/dev), Vitest (tests). Zero runtime dependencies.
 - Vanilla DOM + Canvas for UI/visualization.
 - Deployed to GitHub Pages via `.github/workflows/deploy.yml`.
+- Pull requests to `main` run typecheck, tests and build via `.github/workflows/ci.yml`.
 
 ## Layout
 
